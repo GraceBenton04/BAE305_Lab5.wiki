@@ -36,82 +36,17 @@ Part 1 Circuit 3 – Variable LED Control
 4. Selected two intermediate voltage values between dim and bright settings, for each of the four conditions Dim, Mid 1, Mid 2, Bright, we measured voltages at: T2, T3, T5, T6. Recorded in Table 4.
 5. Calculated voltage drops across, R1, LED1, R2.
 6. Calculated, Collector current (IC) using R1, base current (IB) using R2, Gain (IC / IB).
-7. Created four graphs for the lab report:
+7. Created four graphs for the lab report, IB vs VT6, IC vs VT6, Gain vs VT6, VCE vs VT6.
 
-IB vs VT6
-
-IC vs VT6
-
-Gain vs VT6
-
-VCE vs VT6
-
-Part 2 – Motor Driving Circuit (Figure 6)
-5. Circuit 4 – Controlling Motor Current and Speed
-
-Modified the circuit shown in Figure 5 by:
-
-Replacing LED with motor.
-
-Replacing R1 with 2.2Ω resistor.
-
-Adding NTE 125 diode across motor terminals for back-EMF protection.
-
-Verified proper orientation of the protection diode.
-
-Connected DMM common probe to ground (T4).
-
-Adjusted potentiometer to determine:
-
-Slow Motor setting (lowest T6 voltage where motor just begins to move).
-
-Fast Motor setting (lowest T6 voltage where motor appears to reach full speed).
-
-Speed was monitored by observing voltage at T2.
-
-Selected two intermediate voltage values between slow and fast settings.
-
-For each condition (Slow, Mid 1, Mid 2, Fast):
-
-Measured voltages at:
-
-T2
-
-T3 (VCE)
-
-T5 (VBE)
-
-T6
-
-Recorded values in Table 5.
-
-Calculated voltage drops across:
-
-R1 (2.2Ω)
-
-Motor (M1)
-
-R2
-
-Calculated:
-
-Collector current (motor current, IC) using R1.
-
-Base current (IB) using R2.
-
-Gain (IC / IB).
-
-Compared motor VCE values to LED circuit VCE values.
-
-Created four graphs:
-
-IB vs VT6
-
-IC vs VT6
-
-Gain vs VT6
-
-VCE vs VT6
+### Part 2 – Motor Driving Circuit 
+1. Circuit 4 we modified the circuit shown in Figure 5 by, replacing LED with motor, replacing R1 with 2.2Ω resistor, adding NTE 125 diode across motor terminals for back-EMF protection. Verified proper orientation of the protection diode.
+2. Connected DMM common probe to ground (T4).
+3. Adjusted potentiometer to determine, slow motor setting lowest T6 voltage where motor just begins to move, fast motor setting, lowest T6 voltage where motor appears to reach full speed, speed was monitored by observing voltage at T2. Selected two intermediate voltage values between slow and fast settings.
+4. For each condition, slow, mid 1, mid 2, fast, measured voltages at, T2, T3, T5, T6. Recorded values in Table 5.
+5. Calculated voltage drops across, R1, motor, R2.
+6. Calculated, collector current, motor current, IC, using R1, base current using R2, Gain (IC / IB).
+7. Compared motor VCE values to LED circuit VCE values.
+8. Created four graphs, IB vs VT6, IC vs VT6, Gain vs VT6, VCE vs VT6. 
 
 ## Discussion
 
@@ -125,23 +60,8 @@ Discussion Question 3
 Motor fast setting VCE = 1.78V. This is significantly higher than LED circuit VCE. This indicates higher load current prevents deep saturation.
 
 Discussion Question 4
-Motor fast current = 64.5 mA
-LED current ≈ 11 mA
-
-Motor draws ~6× more current than LED.
-
-Since the switch is rated 200mA, technically it could handle 64.5 mA. However:
-
-Motor generates inductive spikes
-
-Switch wear would increase
-
-Transistor provides safer controlled switching
-
-Therefore, transistor switching is preferred.
+Motor fast current = 64.5 mA, LED current ≈ 11 mA, Motor draws ~6× more current than LED. Since the switch is rated 200mA, technically it could handle 64.5 mA. However: Motor generates inductive spikes, Switch wear would increase, Transistor provides safer controlled switching, Therefore, transistor switching is preferred.
 
 ## Conclusion
 
-This laboratory demonstrated how BJTs function as both current amplifiers and electronic switches. When saturated, the transistor exhibits very low VCE and behaves nearly like a closed switch. The LED circuit confirmed saturation behavior with VCE ≈ 0V, while the motor circuit showed increased VCE due to larger load demands.
-
-The experiment reinforced that current must always be calculated using a known resistance and Ohm’s Law. Additionally, the relationship between IB, IC, and gain was clearly observed as base voltage was varied. Transistors provide safe and efficient switching for higher current loads and are essential components in practical circuit design.
+This laboratory demonstrated how BJTs function as both current amplifiers and electronic switches. When saturated, the transistor exhibits very low VCE and behaves nearly like a closed switch. The LED circuit confirmed saturation behavior with VCE ≈ 0V, while the motor circuit showed increased VCE due to larger load demands. The experiment reinforced that current must always be calculated using a known resistance and Ohm’s Law. Additionally, the relationship between IB, IC, and gain was clearly observed as base voltage was varied. Transistors provide safe and efficient switching for higher current loads and are essential components in practical circuit design.
