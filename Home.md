@@ -33,27 +33,10 @@ Part 1 Circuit 3 – Variable LED Control
 1. Built the circuit shown in Figure 5. Replaced fixed base resistor control with 1kΩ potentiometer, ensured correct wiring of transistor and LED.
 2. Connected DMM common probe to ground (T4).
 3. Adjusted potentiometer to find: Dim LED condition lowest T6 voltage where LED is barely visible, bright LED condition lowest T6 voltage where LED reaches full brightness, brightness was confirmed by monitoring voltage at T2.
-4. Selected two intermediate voltage values between dim and bright settings, for each of the four conditions Dim, Mid 1, Mid 2, Bright, we measured voltages at: T2, T3, T5, T6.
-
-Recorded in Table 4.
-
-Calculated voltage drops across:
-
-R1
-
-LED1
-
-R2
-
-Calculated:
-
-Collector current (IC) using R1.
-
-Base current (IB) using R2.
-
-Gain (IC / IB).
-
-Created four graphs for the lab report:
+4. Selected two intermediate voltage values between dim and bright settings, for each of the four conditions Dim, Mid 1, Mid 2, Bright, we measured voltages at: T2, T3, T5, T6. Recorded in Table 4.
+5. Calculated voltage drops across, R1, LED1, R2.
+6. Calculated, Collector current (IC) using R1, base current (IB) using R2, Gain (IC / IB).
+7. Created four graphs for the lab report:
 
 IB vs VT6
 
