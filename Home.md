@@ -35,8 +35,8 @@ Part 1 Circuit 3 – Variable LED Control
 3. Adjusted potentiometer to find: Dim LED condition lowest T6 voltage where LED is barely visible, bright LED condition lowest T6 voltage where LED reaches full brightness, brightness was confirmed by monitoring voltage at T2.
 4. Selected two intermediate voltage values between dim and bright settings, for each of the four conditions Dim, Mid 1, Mid 2, Bright, we measured voltages at: T2, T3, T5, T6. Recorded in Table 4.
 5. Calculated voltage drops across, R1, LED1, R2.
-6. Calculated, Collector current (IC) using R1, base current (IB) using R2, Gain (IC / IB).
-7. Created four graphs for the lab report, IB vs VT6, IC vs VT6, Gain vs VT6, VCE vs VT6.
+6. Using measured values calculated, Collector current using Ic=V(R1)/R1, base current using Ib=V(R2)/R2, and Gain by Beta=Ic/Ib. 
+7. Created four graphs, Ib vs VT6, Ic vs VT6, Gain vs VT6, Vce vs VT6.
 
 ### Part 2 – Motor Driving Circuit 
 1. Circuit 4 we modified the circuit shown in Figure 5 by, replacing LED with motor, replacing R1 with 2.2Ω resistor, adding NTE 125 diode across motor terminals for back-EMF protection. Verified proper orientation of the protection diode.
