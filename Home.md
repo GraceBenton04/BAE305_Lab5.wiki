@@ -40,11 +40,11 @@ Part 1 Circuit 3 – Variable LED Control
 
 ### Part 2 – Motor Driving Circuit 
 1. Circuit 4 we modified the circuit shown in Figure 5 by, replacing LED with motor, replacing R1 with 2.2Ω resistor, adding NTE 125 diode across motor terminals for back-EMF protection. Verified proper orientation of the protection diode.
-2. Connected DMM common probe to ground (T4).
+2. Connected DMM common probe to ground, T4.
 3. Adjusted potentiometer to determine, slow motor setting lowest T6 voltage where motor just begins to move, fast motor setting, lowest T6 voltage where motor appears to reach full speed, speed was monitored by observing voltage at T2. Selected two intermediate voltage values between slow and fast settings.
 4. For each condition, slow, mid 1, mid 2, fast, measured voltages at, T2, T3, T5, T6. Recorded values in Table 5.
 5. Calculated voltage drops across, R1, motor, R2.
-6. Calculated, collector current, motor current, IC, using R1, base current using R2, Gain (IC / IB).
+6. Using measured calculated, motor current Ic=V(R1)/R2, base current using Ib=V(R2)/R2, Gain using Beta=Ic/Ib.
 7. Compared motor VCE values to LED circuit VCE values.
 8. Created four graphs, IB vs VT6, IC vs VT6, Gain vs VT6, VCE vs VT6. 
 
