@@ -50,6 +50,8 @@ Part 1 Circuit 3 – Variable LED Control
 7. Compared motor VCE values to LED circuit VCE values.
 8. Created four graphs, IB vs VT6, IC vs VT6, Gain vs VT6, VCE vs VT6 using excel scatter plot. 
 
+## Results 
+
 ## Discussion
 
 Discussion Question 1
@@ -63,8 +65,6 @@ Motor fast setting VCE = 1.78V. This is significantly higher than LED circuit VC
 
 Discussion Question 4
 Motor fast current = 64.5 mA, LED current ≈ 11 mA, Motor draws ~6× more current than LED. Since the switch is rated 200mA, technically it could handle 64.5 mA. However: Motor generates inductive spikes, Switch wear would increase, Transistor provides safer controlled switching, Therefore, transistor switching is preferred.
-
-## Results
 
 ## Conclusion
 
