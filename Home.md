@@ -53,6 +53,17 @@ Part 1 Circuit 3 – Variable LED Control
 8. Created four graphs, IB vs VT6, IC vs VT6, Gain vs VT6, VCE vs VT6 using excel scatter plot. 
 
 ## Results 
+![IMG_1](https://github.com/user-attachments/assets/de8ec697-b1cd-4f8f-b00f-23010daabfb7)
+
+![IMG_2](https://github.com/user-attachments/assets/557b7182-6dff-408e-97f8-ea539dd8f138)
+
+![IMG_3](https://github.com/user-attachments/assets/54ac7801-d3e3-414e-b04d-041412460590)
+
+![IMG_4](https://github.com/user-attachments/assets/87452864-27f4-4dd9-b0bb-6743cd8367de)
+
+![IMG_5](https://github.com/user-attachments/assets/391c86a8-319b-421d-9352-d2e99c380201)
+
+![IMG_6](https://github.com/user-attachments/assets/cf614a27-a42b-416d-89f6-e9b8f6c9b6a0)
 
 ## Discussion
 
