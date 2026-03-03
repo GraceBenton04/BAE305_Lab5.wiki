@@ -6,20 +6,20 @@ Date Submitted: March 2, 2026
 
 ## Introduction
 
-The purpose of this laboratory was to investigate the behavior of diodes and bipolar junction transistors (BJTs), specifically using the TIP31C transistor as a switching and current-control device. The lab compared a direct LED-switch circuit to transistor-controlled circuits, and then extended the transistor application to variable LED brightness and motor speed control.Multiple circuits were constructed and tested. Voltages were measured at key test points and used to calculate base current (IB), collector current (IC), transistor gain (β), and collector-emitter voltage (VCE). Results showed that the transistor effectively acts as a low-voltage switch when saturated and allows control of higher-current loads such as motors. The experimental gain values and voltage drops were consistent with expected transistor behavior.
+The purpose of this laboratory was to investigate the behavior of diodes and bipolar junction transistors (BJTs), specifically using the TIP31C transistor as a switching and current-control device. The lab compared a direct LED-switch circuit to transistor-controlled circuits, and then extended the transistor application to variable LED brightness and motor speed control. Multiple circuits were constructed and tested. Voltages were measured at key test points and used to calculate base current (IB), collector current (IC), transistor gain (β), and collector-emitter voltage (VCE). Results showed that the transistor effectively acts as a low-voltage switch when saturated and allows control of higher-current loads such as motors. The experimental gain values and voltage drops were consistent with expected transistor behavior.
 
 ## Methods
-1. Measured the actual resistance of each resistor using the DMM and recorded the values in Table 1.
-2. Set the DC power supply to 5V and verified the output voltage before connecting to the circuit.
+1. Measured the resistance of each resistor using the DMM and recorded the values in Table 1.
+2. Set the DC power supply to 5V and verified the output voltage with the DMM.
 
 ### Part 1 – LED Driving Circuits
-1. Circuit 1 – LED Directly Connected to Switch
-2. Built the circuit shown in Figure 3 on the breadboard: LED connected in series with the 270Ω resistor, slide switch connected in series with the LED circuit, circuit connected to 5V supply.
-3. Connected the black (common) DMM probe to ground (T4) at a point closest to the switch terminal to avoid small voltage drops.
-4. With the switch in the ON position: measured voltages at test points T1, T2, and T3 (with respect to ground).Recorded voltages in Table 2.
-5. With the switch in the OFF position, measured voltages at the same test points. Recorded voltages in Table 2.
-6. Calculated voltage drops across: R1, LED1, S1, these were calculated from measured node voltages.
-7. Calculated current through the LED using Ohm’s Law: I = V_R1 / R1. Only the known resistor (R1) was used to calculate current. The LED voltage drop was NOT used.
+Part 1 Circuit 1 – LED Directly Connected to Switch
+2. Built the first circuit on the breadboard putting a LED connected in series with the 270Ω resistor, slide switch connected in series with the LED circuit, circuit connected to 5V supply.
+3. Connected the black DMM lead to ground at T4, to avoid small voltage drops.
+4. With the switch in the ON position: measured voltages at test points T1, T2, and T3 with respect to ground, T4.
+5. With the switch in the OFF position, measured voltages at the same test points. 
+6. Calculated voltage drops across: R1, LED1, S1, these were calculated from measured node voltages. To find the voltage drop across a component we subtracted the voltage at the node on one side of the component from the voltage at the node on the other side. For example, V(R1)=V(T2)-V(T1). 
+7. Calculated current through the LED using Ohm’s Law: I = V(R1)/R1, using the measured values for R1 and V(R1). Recorded all measured and calculated values in Table 2.
 
 Part 1 Circuit 2 – LED Driven by Transistor
 
