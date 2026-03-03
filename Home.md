@@ -14,30 +14,32 @@ The purpose of this laboratory was to investigate the behavior of diodes and bip
 2. Set the DC power supply to 5V and verified the output voltage with the DMM.
 
 ### Part 1 – LED Driving Circuits
+
 Part 1 Circuit 1 – LED Directly Connected to Switch
-2. Built the first circuit on the breadboard putting a LED connected in series with the 270Ω resistor, slide switch connected in series with the LED circuit, circuit connected to 5V supply.
-3. Connected the black DMM lead to ground at T4, to avoid small voltage drops.
-4. With the switch in the ON position: measured voltages at test points T1, T2, and T3 with respect to ground, T4.
-5. With the switch in the OFF position, measured voltages at the same test points. 
-6. Calculated voltage drops across: R1, LED1, S1, these were calculated from measured node voltages. To find the voltage drop across a component we subtracted the voltage at the node on one side of the component from the voltage at the node on the other side. For example, V(R1)=V(T2)-V(T1). 
-7. Calculated current through the LED using Ohm’s Law: I = V(R1)/R1, using the measured values for R1 and V(R1). Recorded all measured and calculated values in Table 2.
+
+1. Built the first circuit on the breadboard putting a LED connected in series with the 270Ω resistor, slide switch connected in series with the LED circuit, circuit connected to 5V supply.
+2. Connected the black DMM lead to ground at T4, to avoid small voltage drops.
+3. With the switch in the ON position: measured voltages at test points T1, T2, and T3 with respect to ground, T4.
+4. With the switch in the OFF position, measured voltages at the same test points. 
+5. Calculated voltage drops across: R1, LED1, S1, these were calculated from measured node voltages. To find the voltage drop across a component we subtracted the voltage at the node on one side of the component from the voltage at the node on the other side. For example, V(R1)=V(T2)-V(T1). 
+6. Calculated current through the LED using Ohm’s Law: I = V(R1)/R1, using the measured values for R1 and V(R1). Recorded all measured and calculated values in Table 2.
 
 Part 1 Circuit 2 – LED Driven by Transistor
 
-1. To build the second circuit the TIP31C transistor was properly connected by, connecting R2 1kΩ between the switch and the transistor base, connected R1 270Ω in series with the LED at the collector, and connected the emitter of the transistor to the ground at T4. Then connected T7 and T1 to 5VDC output.
-2. With the switch ON, measured voltages at: T2, T3, T5, T6, recorded values in Table 3. To measure the voltages the black lead of the DMM stayed connected to the ground at T4 while the red lead moved to the node being measured. 
-3. With the switch off, repeated measurements, Recorded in Table 3.
-4. Calculated voltage drops across: R1, LED1, R2, S1. Calculated the collector current using using Ic=V(R1)/R1, base current using Ib=V(R2)/R2, Gain using β=Ic/Ib, determined VCE and compared it to the datasheet saturation voltage.
+7. To build the second circuit the TIP31C transistor was properly connected by, connecting R2 1kΩ between the switch and the transistor base, connected R1 270Ω in series with the LED at the collector, and connected the emitter of the transistor to the ground at T4. Then connected T7 and T1 to 5VDC output.
+8. With the switch ON, measured voltages at: T2, T3, T5, T6, recorded values in Table 3. To measure the voltages the black lead of the DMM stayed connected to the ground at T4 while the red lead moved to the node being measured. 
+9. With the switch off, repeated measurements, Recorded in Table 3.
+10. Calculated voltage drops across: R1, LED1, R2, S1. Calculated the collector current using using Ic=V(R1)/R1, base current using Ib=V(R2)/R2, Gain using β=Ic/Ib, determined VCE and compared it to the datasheet saturation voltage.
 
 Part 1 Circuit 3 – Variable LED Control
 
-1. To build the next circuit we replaced fixed base resistor control with 1kΩ potentiometer, ensured correct wiring of transistor and LED.
-3. Adjusted potentiometer to find the Dim LED condition lowest T6 voltage where LED is barely visible, bright LED condition lowest T6 voltage where LED reaches full brightness, brightness was confirmed by monitoring voltage at T2.
-4. Selected two intermediate voltage values between dim and bright settings, for each of the four conditions Dim, Mid 1, Mid 2, Bright.
-2. Followed the same process to measure the voltages at the test points at T2, T3. Recorded in Table 4.
-5. Calculated voltage drops across, R1, LED1, R2 using the same formulas as stated above.
-6. Using measured values calculated, collector current using Ic=V(R1)/R1, base current using Ib=V(R2)/R2, and Gain by β=Ic/Ib. 
-7. Created four graphs, Ib vs VT6, Ic vs VT6, Gain vs VT6, Vce vs VT6 using excel scatter plot.
+11. To build the next circuit we replaced fixed base resistor control with 1kΩ potentiometer, ensured correct wiring of transistor and LED.
+12. Adjusted potentiometer to find the Dim LED condition lowest T6 voltage where LED is barely visible, bright LED condition lowest T6 voltage where LED reaches full brightness, brightness was confirmed by monitoring voltage at T2.
+13. Selected two intermediate voltage values between dim and bright settings, for each of the four conditions Dim, Mid 1, Mid 2, Bright.
+14. Followed the same process to measure the voltages at the test points at T2, T3. Recorded in Table 4.
+15. Calculated voltage drops across, R1, LED1, R2 using the same formulas as stated above.
+16. Using measured values calculated, collector current using Ic=V(R1)/R1, base current using Ib=V(R2)/R2, and Gain by β=Ic/Ib. 
+17. Created four graphs, Ib vs VT6, Ic vs VT6, Gain vs VT6, Vce vs VT6 using excel scatter plot.
 
 ### Part 2 – Motor Driving Circuit
  
