@@ -53,17 +53,40 @@ Part 1 Circuit 3 – Variable LED Control
 8. Created four graphs, IB vs VT6, IC vs VT6, Gain vs VT6, VCE vs VT6 using excel scatter plot. 
 
 ## Results 
-![IMG_1](https://github.com/user-attachments/assets/de8ec697-b1cd-4f8f-b00f-23010daabfb7)
+Resistor (ohms) | Measured
+-- | --
+2.2 | 3
+270 | 267.7
+1000 | 986
+<caption> Table 1 </caption>
+The above table shows the measured resistances of each resistor. For the 2.2 ohm resistor to fall within its tolerance of +-5% we had to subtract the resistance of the leads which we measured to be 0.7 ohms. The other two resistors have negligible effects from the leads and still fall within the tolerance.
+
+![IMG_5](https://github.com/user-attachments/assets/391c86a8-319b-421d-9352-d2e99c380201)
+<caption> Figure 1: An LED directly connected to a switch </caption><br><br>
+
+The voltages we recorded in the circuit displayed in Figure 1 for Part 1 are displayed in Table 2.<br>
+
+Voltage (V) | Measured Switch on | Switch off
+-- | -- | --
+T1 | 4.97 | 4.988
+T2 | 1.995 | 4.988
+T3 | 0 | 3.48
+Component |   |  
+R1 | 2.98 | 0
+LED Green | 2 | 0.06
+S1 | 0 | 3.5
+Current Thru   (mA) |  
+LED Green | 18.49 | 0.01
+<caption> Table 2 </caption> <br>
+
+![IMG_4](https://github.com/user-attachments/assets/87452864-27f4-4dd9-b0bb-6743cd8367de)
+<caption> Figure 2: Controlling LED Current Using a Transistor. </caption>
 
 ![IMG_2](https://github.com/user-attachments/assets/557b7182-6dff-408e-97f8-ea539dd8f138)
 
-![IMG_3](https://github.com/user-attachments/assets/54ac7801-d3e3-414e-b04d-041412460590)
 
-![IMG_4](https://github.com/user-attachments/assets/87452864-27f4-4dd9-b0bb-6743cd8367de)
 
-![IMG_5](https://github.com/user-attachments/assets/391c86a8-319b-421d-9352-d2e99c380201)
-
-![IMG_6](https://github.com/user-attachments/assets/cf614a27-a42b-416d-89f6-e9b8f6c9b6a0)
+![IMG_1](https://github.com/user-attachments/assets/de8ec697-b1cd-4f8f-b00f-23010daabfb7)
 
 ## Discussion
 
@@ -82,3 +105,6 @@ Motor fast current = 64.5 mA, LED current ≈ 11 mA, Motor draws ~6× more curre
 ## Conclusion
 
 This laboratory demonstrated how BJTs function as both current amplifiers and electronic switches. When saturated, the transistor exhibits very low VCE and behaves nearly like a closed switch. The LED circuit confirmed saturation behavior with VCE ≈ 0V, while the motor circuit showed increased VCE due to larger load demands. The experiment reinforced that current must always be calculated using a known resistance and Ohm’s Law. Additionally, the relationship between IB, IC, and gain was clearly observed as base voltage was varied. Transistors provide safe and efficient switching for higher current loads and are essential components in practical circuit design.
+
+
+
