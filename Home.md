@@ -62,7 +62,7 @@ Resistor (ohms) | Measured
 The above table shows the measured resistances of each resistor. For the 2.2 ohm resistor to fall within its tolerance of +-5% we had to subtract the resistance of the leads which we measured to be 0.7 ohms. The other two resistors have negligible effects from the leads and still fall within the tolerance.
 
 ![IMG_5](https://github.com/user-attachments/assets/391c86a8-319b-421d-9352-d2e99c380201)
-<caption> Figure 1: An LED directly connected to a switch </caption><br><br>
+<caption> Figure 1: An LED directly connected to a switch </caption><br><br><br>
 
 The voltages we recorded in the circuit displayed in Figure 1 for Part 1 are displayed in Table 2.<br>
 
@@ -81,12 +81,84 @@ LED Green | 18.49 | 0.01
 
 ![IMG_4](https://github.com/user-attachments/assets/87452864-27f4-4dd9-b0bb-6743cd8367de)
 <caption> Figure 2: Controlling LED Current Using a Transistor. </caption>
+<br><br><br>
+
+The voltages recorded from the transistor circuit, shown in Figure 2, are recorded in Table 3.
+
+Test Point | V Switch on | V Switch off
+-- | -- | --
+T2 | 1.999 | 4.988
+T3(Vce) | 0.007 | 3.48
+T5(Vbe) | 0.671 | 0.005
+T6 | 4.988 | 0.03
+Component |   |  
+R1 | 2.96 | 0
+LED Green | 1.995 | 0.62
+R2 | 4.292 | 0
+S1 | 0 | 4.528
+Current (mA) | Current thru Switch on | Current thru off
+LED Green(Ic) | 11.04 | 0.01
+R2(Ib) | 4.35 | 0.01
+<caption> Table 3 </caption> <br><br>
 
 ![IMG_2](https://github.com/user-attachments/assets/557b7182-6dff-408e-97f8-ea539dd8f138)
+<caption> Figure 3: Controlling LED Current Using a Transistor. </caption>
+<br><br><br>
+
+The Voltages recorded in Table 4 are those measured from the circuit shown in Figure 3.
 
 
+Test Point | V (LED dim) | V LED Mid 1 | V LED Mid 2 | Bright
+-- | -- | -- | -- | --
+T2 | 4.48 | 4.09 | 2.138 | 2.01
+T3(Vce) | 2.57 | 2.17 | 0.141 | 0.018
+T5(Vbe) | 0.356 | 0.55 | 0.584 | 0.623
+T6 | 0.544 | 0.563 | 0.641 | 1.824
+Component |   |   |   |  
+R1 | 4.97 | 0.862 | 2.836 | 2.97
+LED1 | 0.01 | 1.924 | 1.989 | 1.993
+R2 | 0.08 | 0.012 | 0.058 | 1.2
+(mA) | Thru Dim | Thru Mid1 | Thru Mid2 | Thru Bright
+LED1 (Ic) | 0.0185656 | 0.00322 | 0.010594 | 0.011095
+R2 (Ib) | 8.114E-05 | 1.22E-05 | 5.88E-05 | 0.001217
+Gain (Ic/Ib) | 228.82051 | 264.5785 | 180.0971 | 9.115988
+<caption> Table 4 </caption> <br><br>
+
+<img width="756" height="454" alt="image" src="https://github.com/user-attachments/assets/cce6da9b-c268-4b68-8d8b-6b3a05d84a7c" />
+<img width="755" height="454" alt="image" src="https://github.com/user-attachments/assets/52d8fd82-170f-42a2-a05c-06be2632ff3b" />
+<img width="756" height="453" alt="image" src="https://github.com/user-attachments/assets/9a138831-2199-40d9-a09b-485ce787d12e" />
+<img width="755" height="453" alt="image" src="https://github.com/user-attachments/assets/b0700ba6-2e67-42a1-a8c9-3f267ef3fb20" />
+<br>
 
 ![IMG_1](https://github.com/user-attachments/assets/de8ec697-b1cd-4f8f-b00f-23010daabfb7)
+<caption> Figure 4: Controlling Motor Current and Speed using a Transistor. </caption>
+<br><br>
+
+The voltages recorded in Table 5 are from the circuit shown in Figure 4.<br>
+
+Voltage (V) | Slow | Mid 1 | Mid 2 | Fast
+-- | -- | -- | -- | --
+T2 | 2.84 | 4.85 | 4.825 | 4.814
+T3(Vce) | 2.6 | 1.951 | 0.891 | 1.78
+T5(Vbe) | 0.612 | 0.619 | 0.629 | 0.634
+T6 | 0.778 | 0.793 | 0.808 | 0.929
+Components |   |   |   |  
+R1 | 0.125 | 0.128 | 0.129 | 0.149
+M1 | 2.19 | 2.93 | 4.02 | 4.656
+R2 | 1.66 | 0.176 | 0.179 | 0.293
+mA | Thru Current |   |  
+M1 (Ic) | 0.0416667 | 0.042667 | 0.043 | 0.049667
+R2 (Ib) | 0.0016836 | 0.000178 | 0.000182 | 0.000297
+Gain (Ic/Ib) | 24.748996 | 239.0303 | 236.8603 | 167.1377
+<caption> Table 5 </caption>
+
+<img width="766" height="453" alt="image" src="https://github.com/user-attachments/assets/9a576830-89cb-4ffe-831b-ad1f1477f3f2" />
+<img width="756" height="453" alt="image" src="https://github.com/user-attachments/assets/074f00cf-8857-4ca5-bcb8-ad65c0f82403" />
+<img width="766" height="453" alt="image" src="https://github.com/user-attachments/assets/83d772b7-61e0-42c4-9994-f124c6f963e0" />
+<img width="755" height="454" alt="image" src="https://github.com/user-attachments/assets/099c8be4-2532-49a6-b287-43e2359d2749" />
+<br>
+
+
 
 ## Discussion
 
