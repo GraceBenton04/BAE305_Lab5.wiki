@@ -9,6 +9,7 @@ Date Submitted: March 2, 2026
 The purpose of this laboratory was to investigate the behavior of diodes and bipolar junction transistors (BJTs), specifically using the TIP31C transistor as a switching and current-control device. The lab compared a direct LED-switch circuit to transistor-controlled circuits, and then extended the transistor application to variable LED brightness and motor speed control. Multiple circuits were constructed and tested. Voltages were measured at key test points and used to calculate base current (IB), collector current (IC), transistor gain (β), and collector-emitter voltage (VCE). Results showed that the transistor effectively acts as a low-voltage switch when saturated and allows control of higher-current loads such as motors. The experimental gain values and voltage drops were consistent with expected transistor behavior.
 
 ## Methods
+
 1. Measured the resistance of each resistor using the DMM and recorded the values in Table 1.
 2. Set the DC power supply to 5V and verified the output voltage with the DMM.
 
@@ -23,30 +24,31 @@ Part 1 Circuit 1 – LED Directly Connected to Switch
 
 Part 1 Circuit 2 – LED Driven by Transistor
 
-1. Built the circuit shown in Figure ?: Connected TIP31C transistor properly (collector, base, emitter), connected R2 (1kΩ) between switch and transistor base, connected R1 (270Ω) in series with the LED at the collector, connected T7 to 5VDC output and T1 to main output, connected DMM common probe to ground (T4).
-2. With the switch ON, measured voltages at: T2, T3, T5, T6, recorded values in Table 3. 
+1. To build the second circuit the TIP31C transistor was properly connected by, connecting R2 1kΩ between the switch and the transistor base, connected R1 270Ω in series with the LED at the collector, and connected the emitter of the transistor to the ground at T4. Then connected T7 and T1 to 5VDC output.
+2. With the switch ON, measured voltages at: T2, T3, T5, T6, recorded values in Table 3. To measure the voltages the black lead of the DMM stayed connected to the ground at T4 while the red lead moved to the node being measured. 
 3. With the switch off, repeated measurements, Recorded in Table 3.
-4. Calculated voltage drops across: R1, LED1, R2, S1. Calculated: collector current (IC) using voltage across R1, base current (IB) using voltage across R2, Gain using: Gain = IC / IB, determined VCE and compared it to the datasheet saturation voltage.
+4. Calculated voltage drops across: R1, LED1, R2, S1. Calculated the collector current using using Ic=V(R1)/R1, base current using Ib=V(R2)/R2, Gain using Beta=Ic/Ib, determined VCE and compared it to the datasheet saturation voltage.
 
 Part 1 Circuit 3 – Variable LED Control
 
-1. Built the circuit shown in Figure 5. Replaced fixed base resistor control with 1kΩ potentiometer, ensured correct wiring of transistor and LED.
-2. Connected DMM common probe to ground (T4).
-3. Adjusted potentiometer to find: Dim LED condition lowest T6 voltage where LED is barely visible, bright LED condition lowest T6 voltage where LED reaches full brightness, brightness was confirmed by monitoring voltage at T2.
-4. Selected two intermediate voltage values between dim and bright settings, for each of the four conditions Dim, Mid 1, Mid 2, Bright, we measured voltages at: T2, T3, T5, T6. Recorded in Table 4.
-5. Calculated voltage drops across, R1, LED1, R2.
-6. Using measured values calculated, Collector current using Ic=V(R1)/R1, base current using Ib=V(R2)/R2, and Gain by Beta=Ic/Ib. 
-7. Created four graphs, Ib vs VT6, Ic vs VT6, Gain vs VT6, Vce vs VT6.
+1. To build the next circuit we replaced fixed base resistor control with 1kΩ potentiometer, ensured correct wiring of transistor and LED.
+3. Adjusted potentiometer to find the Dim LED condition lowest T6 voltage where LED is barely visible, bright LED condition lowest T6 voltage where LED reaches full brightness, brightness was confirmed by monitoring voltage at T2.
+4. Selected two intermediate voltage values between dim and bright settings, for each of the four conditions Dim, Mid 1, Mid 2, Bright.
+2. Followed the same process to measure the voltages at the test points at T2, T3. Recorded in Table 4.
+5. Calculated voltage drops across, R1, LED1, R2 using the same formulas as stated above.
+6. Using measured values calculated, collector current using Ic=V(R1)/R1, base current using Ib=V(R2)/R2, and Gain by Beta=Ic/Ib. 
+7. Created four graphs, Ib vs VT6, Ic vs VT6, Gain vs VT6, Vce vs VT6 using excel scatter plot.
 
-### Part 2 – Motor Driving Circuit 
-1. Circuit 4 we modified the circuit shown in Figure 5 by, replacing LED with motor, replacing R1 with 2.2Ω resistor, adding NTE 125 diode across motor terminals for back-EMF protection. Verified proper orientation of the protection diode.
+### Part 2 – Motor Driving Circuit
+ 
+1. To build circuit 4 we modified the pervious circuit by, replacing LED with motor, replacing R1 with 2.2Ω resistor, adding NTE 125 diode across motor terminals for back-EMF protection. Verified proper orientation of the protection diode.
 2. Connected DMM common probe to ground, T4.
 3. Adjusted potentiometer to determine, slow motor setting lowest T6 voltage where motor just begins to move, fast motor setting, lowest T6 voltage where motor appears to reach full speed, speed was monitored by observing voltage at T2. Selected two intermediate voltage values between slow and fast settings.
-4. For each condition, slow, mid 1, mid 2, fast, measured voltages at, T2, T3, T5, T6. Recorded values in Table 5.
-5. Calculated voltage drops across, R1, motor, R2.
+4. For each condition, slow, mid 1, mid 2, fast, measured voltages at, T2, T3, T5, T6. To measure these voltages followed the same process as done in part 1. Recorded values in Table 5.
+5. Calculated voltage drops across, R1, motor, R2 still following the same formulas used in part 1.
 6. Using measured calculated, motor current Ic=V(R1)/R2, base current using Ib=V(R2)/R2, Gain using Beta=Ic/Ib.
 7. Compared motor VCE values to LED circuit VCE values.
-8. Created four graphs, IB vs VT6, IC vs VT6, Gain vs VT6, VCE vs VT6. 
+8. Created four graphs, IB vs VT6, IC vs VT6, Gain vs VT6, VCE vs VT6 using excel scatter plot. 
 
 ## Discussion
 
@@ -61,6 +63,8 @@ Motor fast setting VCE = 1.78V. This is significantly higher than LED circuit VC
 
 Discussion Question 4
 Motor fast current = 64.5 mA, LED current ≈ 11 mA, Motor draws ~6× more current than LED. Since the switch is rated 200mA, technically it could handle 64.5 mA. However: Motor generates inductive spikes, Switch wear would increase, Transistor provides safer controlled switching, Therefore, transistor switching is preferred.
+
+## Results
 
 ## Conclusion
 
